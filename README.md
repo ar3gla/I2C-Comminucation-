@@ -1,7 +1,8 @@
-﻿# I2C Communication – Embedded Systems Project
+# I2C Communication – Embedded Systems Project
 
 **Course:** CECS 447 – Embedded Systems  
 **Project:** Embedded Systems Integration – Color Detection & IMU Servo Control  
+**Author:** Alfredo Regla  
 **Team:** Group 7 | California State University, Long Beach
 
 ---
